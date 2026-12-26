@@ -55,8 +55,9 @@ The notebook reads `data/superstore.csv` if present and falls back to the URL ab
 
 ```
 superstore_sales_analysis.ipynb   Full analysis with executed outputs and charts
-data/superstore.csv               Dataset snapshot used for the run
 ```
+
+The dataset is not committed here. The notebook downloads it from the source link above on first run (about 2.3 MB).
 
 ## How to run
 
